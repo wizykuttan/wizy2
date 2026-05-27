@@ -28,4 +28,4 @@ client.on("guildMemberAdd", member => {
 
 });
 
-client.login("YOUR_BOT_TOKEN");
+client.login("MTUwOTE2NTcyMDUxNTExNzA2Ng.Gbh_8b.perJB05EDmG7QrVdg46JNE_hpLmsa__JmT2nhw");
